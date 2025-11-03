@@ -3,7 +3,8 @@
 A React Native application that provides local hourly weather forecasts and active state-wide weather alerts using the National Weather Service API.
 
 
-*(Insert a screenshot or GIF of your app here)*
+<img width="323" height="757" alt="image" src="https://github.com/user-attachments/assets/c795fc56-98c7-44fa-a90c-f907a9f04d1d" />
+
 
 ---
 
